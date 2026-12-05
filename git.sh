@@ -90,3 +90,6 @@ git grep "search-term"
 # set commit date to now
 # https://stackoverflow.com/questions/9110310/update-git-commit-author-date-when-amending
 git commit --amend --date=now --no-edit
+
+# create new repo in github (interactively)
+gh repo create
