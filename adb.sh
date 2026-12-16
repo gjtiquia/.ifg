@@ -42,3 +42,10 @@ adb shell top
 
 # check global free RAM in MB
 adb shell free -m
+
+# keep awake while charging
+adb shell svc power stayon true
+
+# (revert to default) keep awake while charging
+adb shell svc power stayon false
+
